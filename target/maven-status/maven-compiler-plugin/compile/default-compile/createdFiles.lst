@@ -1,0 +1,3 @@
+com\example\mail\service\EmailService.class
+com\example\mail\controller\MailController.class
+com\example\mail\SharedPointFolderMailApplication.class
